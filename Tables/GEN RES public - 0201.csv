@@ -1,0 +1,10 @@
+Values,Resistance,GPN,Tol. (%),Power,Voltage,Description
+0,Ω,GPR02010R,,50mW,25V,"Zero Ohm Resistor, Jumper, 0201 [0603 Metric], Thick Film, 50 mW, 500 mA, Surface Mount Device"
+1,Ω,GPR02011R,1,50mW,25V,"SMD Chip Resistor, 1 ohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
+10,Ω,GPR020110R,1,50mW,25V,"SMD Chip Resistor, 10 ohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
+100,Ω,GPR0201100R,1,50mW,25V,"SMD Chip Resistor, 100 ohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
+1,kΩ,GPR02011K,1,50mW,25V,"SMD Chip Resistor, 1 kohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
+10,kΩ,GPR020110K,1,50mW,25V,"SMD Chip Resistor, 10 kohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
+100,kΩ,GPR0201100K,1,50mW,25V,"SMD Chip Resistor, 100 kohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
+1,MΩ,GPR02011M,1,50mW,25V,"SMD Chip Resistor, 1 Mohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
+10,MΩ,GPR020110M,1,50mW,25V,"SMD Chip Resistor, 10 Mohm, ± 1%, 50 mW, 0201 [0603 Metric], Thick Film, General Purpose"
